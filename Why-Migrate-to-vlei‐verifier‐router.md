@@ -56,7 +56,8 @@ The `vlei-verifier-router` consistently outperforms a single verifier, deliverin
 
 The router maintains **lower response times** compared to a standalone verifier, particularly under heavy load.
 
-![chart](https://github.com/user-attachments/assets/f137931a-f151-4656-801b-3183020050b5)
+![chart(3)](https://github.com/user-attachments/assets/eff79ac0-36cc-4efe-aa45-4b43fba74751)
+
 
 
 ----------
